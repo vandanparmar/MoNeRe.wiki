@@ -16,7 +16,8 @@ obj1 = model.reactions.get_by_id(obj1_str).flux_expression
 obj2_str = 'EX_O2_e'
 obj2 = model.reactions.get_by_id(obj2_str).flux_expression
 filename = 'test_data.json'
-```Basic parameters for the dataset generation, regression and reconstruction can then be set.
+```
+Basic parameters for the dataset generation, regression and reconstruction can then be set.
 ```LAMBD = 1.0
 ALPHA = 0.5
 CUTOFF = 99
@@ -25,7 +26,8 @@ INDIV = 200
 NODES = 40
 RECON_POINTS = 200
 CORES = 0
-```Here, the values of ($\lambda = 1.0, \alpha = 0.5, \tau = 0.99$) are used and typical values for the number of generations, individuals per generation and reconstruction points. This would use the single threaded version of the code, but `CORES' can be set to the desired number of cores to be used in order to enable multithreading (with 0 using the sequential version).
+```
+Here, the values of ($\lambda = 1.0, \alpha = 0.5, \tau = 0.99$) are used and typical values for the number of generations, individuals per generation and reconstruction points. This would use the single threaded version of the code, but `CORES' can be set to the desired number of cores to be used in order to enable multithreading (with 0 using the sequential version).
 
 
 Running Pareto data generation and storing to initial JSON file.
